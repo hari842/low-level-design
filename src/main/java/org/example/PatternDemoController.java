@@ -4,19 +4,19 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import patterns.decorator.AlmondMilk;
-import patterns.decorator.Beverage;
-import patterns.decorator.Espresso;
-import patterns.decorator.GoatMilk;
-import patterns.decorator.Milk;
-import patterns.observer.EmailNotification;
-import patterns.observer.OrderService;
-import patterns.observer.ProductOrder;
-import patterns.observer.SmsNotification;
-import patterns.observer.WhatsappNotification;
-import patterns.strategy.AbstractApplications;
-import patterns.strategy.CardPayment;
-import patterns.strategy.Phonepe;
+import patterns.structuralDesignPatterns.decorator.AlmondMilk;
+import patterns.structuralDesignPatterns.decorator.Beverage;
+import patterns.structuralDesignPatterns.decorator.Espresso;
+import patterns.structuralDesignPatterns.decorator.GoatMilk;
+import patterns.structuralDesignPatterns.decorator.Milk;
+import patterns.behavioralDesignPatterns.observer.EmailNotification;
+import patterns.behavioralDesignPatterns.observer.OrderService;
+import patterns.behavioralDesignPatterns.observer.ProductOrder;
+import patterns.behavioralDesignPatterns.observer.SmsNotification;
+import patterns.behavioralDesignPatterns.observer.WhatsappNotification;
+import patterns.behavioralDesignPatterns.strategy.AbstractApplications;
+import patterns.behavioralDesignPatterns.strategy.CardPayment;
+import patterns.behavioralDesignPatterns.strategy.Phonepe;
 
 @RestController
 @RequestMapping("/demo")
@@ -25,6 +25,7 @@ public class PatternDemoController {
     public String strategy() {
         AbstractApplications phonepe = new Phonepe();
         phonepe.setPayment(new CardPayment());
+        phonepe.makePayment();
         return "PhonePe switched at runtime to CardPayment";
     }
 
