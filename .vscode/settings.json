@@ -1,6 +1,5 @@
 {
     "java.compile.nullAnalysis.mode": "automatic",
-    "editor.codeActionsOnSave": {
-  "source.organizeImports": "explicit"
-}
+    "java.saveActions.organizeImports": true,
+    "java.completion.addImportsOnPaste": true
 }

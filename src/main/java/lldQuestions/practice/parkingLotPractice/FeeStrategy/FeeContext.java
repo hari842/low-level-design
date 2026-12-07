@@ -1,9 +1,9 @@
-package lldQuestions.parkingLotPractice.FeeStrategy;
+package lldQuestions.practice.parkingLotPractice.FeeStrategy;
 
 import java.util.Objects;
 
-import lldQuestions.parkingLotPractice.Enums.DurationType;
-import lldQuestions.parkingLotPractice.Enums.VehicleType;
+import lldQuestions.practice.parkingLotPractice.Enums.DurationType;
+import lldQuestions.practice.parkingLotPractice.Enums.VehicleType;
 
 public class FeeContext {
 

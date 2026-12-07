@@ -1,23 +1,23 @@
-package lldQuestions.parkingLotPractice;
+package lldQuestions.practice.parkingLotPractice;
 
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
 
-import lldQuestions.parkingLotPractice.Enums.DurationType;
-import lldQuestions.parkingLotPractice.FeeStrategy.DayFeeStrategy;
-import lldQuestions.parkingLotPractice.FeeStrategy.FeeStrategy;
-import lldQuestions.parkingLotPractice.FeeStrategy.HourFeeStrategy;
-import lldQuestions.parkingLotPractice.ParkingLot.BikeParkingSpot;
-import lldQuestions.parkingLotPractice.ParkingLot.CarParkingSpot;
-import lldQuestions.parkingLotPractice.ParkingLot.ParkingLot;
-import lldQuestions.parkingLotPractice.ParkingLot.ParkingSpot;
-import lldQuestions.parkingLotPractice.PaymentStrategy.CardPayment;
-import lldQuestions.parkingLotPractice.PaymentStrategy.CashPayment;
-import lldQuestions.parkingLotPractice.PaymentStrategy.PaymentStrategy;
-import lldQuestions.parkingLotPractice.Vehicle.Bike;
-import lldQuestions.parkingLotPractice.Vehicle.Car;
-import lldQuestions.parkingLotPractice.Vehicle.Vehicle;
+import lldQuestions.practice.parkingLotPractice.Enums.DurationType;
+import lldQuestions.practice.parkingLotPractice.FeeStrategy.DayFeeStrategy;
+import lldQuestions.practice.parkingLotPractice.FeeStrategy.FeeStrategy;
+import lldQuestions.practice.parkingLotPractice.FeeStrategy.HourFeeStrategy;
+import lldQuestions.practice.parkingLotPractice.ParkingLot.BikeParkingSpot;
+import lldQuestions.practice.parkingLotPractice.ParkingLot.CarParkingSpot;
+import lldQuestions.practice.parkingLotPractice.ParkingLot.ParkingLot;
+import lldQuestions.practice.parkingLotPractice.ParkingLot.ParkingSpot;
+import lldQuestions.practice.parkingLotPractice.PaymentStrategy.CardPayment;
+import lldQuestions.practice.parkingLotPractice.PaymentStrategy.CashPayment;
+import lldQuestions.practice.parkingLotPractice.PaymentStrategy.PaymentStrategy;
+import lldQuestions.practice.parkingLotPractice.Vehicle.Bike;
+import lldQuestions.practice.parkingLotPractice.Vehicle.Car;
+import lldQuestions.practice.parkingLotPractice.Vehicle.Vehicle;
 
 public class Main {
     public static void main(String[] args) {

@@ -1,9 +1,9 @@
-package lldQuestions.parkingLotPractice.ParkingLot;
+package lldQuestions.practice.parkingLotPractice.ParkingLot;
 
 import java.util.Objects;
 
-import lldQuestions.parkingLotPractice.Enums.VehicleType;
-import lldQuestions.parkingLotPractice.Vehicle.Vehicle;
+import lldQuestions.practice.parkingLotPractice.Enums.VehicleType;
+import lldQuestions.practice.parkingLotPractice.Vehicle.Vehicle;
 
 public abstract class ParkingSpot {
 

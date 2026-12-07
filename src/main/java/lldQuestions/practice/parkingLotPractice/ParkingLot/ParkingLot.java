@@ -1,9 +1,9 @@
-package lldQuestions.parkingLotPractice.ParkingLot;
+package lldQuestions.practice.parkingLotPractice.ParkingLot;
 
 import java.util.List;
 import java.util.Objects;
 
-import lldQuestions.parkingLotPractice.Vehicle.Vehicle;
+import lldQuestions.practice.parkingLotPractice.Vehicle.Vehicle;
 
 
 public class ParkingLot {

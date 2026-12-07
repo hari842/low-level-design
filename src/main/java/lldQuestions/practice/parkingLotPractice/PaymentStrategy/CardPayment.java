@@ -1,4 +1,4 @@
-package lldQuestions.parkingLotPractice.PaymentStrategy;
+package lldQuestions.practice.parkingLotPractice.PaymentStrategy;
 
 
 public class CardPayment implements PaymentStrategy{

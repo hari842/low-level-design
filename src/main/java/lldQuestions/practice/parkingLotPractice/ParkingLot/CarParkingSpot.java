@@ -1,6 +1,6 @@
-package lldQuestions.parkingLotPractice.ParkingLot;
+package lldQuestions.practice.parkingLotPractice.ParkingLot;
 
-import lldQuestions.parkingLotPractice.Enums.VehicleType;
+import lldQuestions.practice.parkingLotPractice.Enums.VehicleType;
 
 public class CarParkingSpot extends ParkingSpot {
 

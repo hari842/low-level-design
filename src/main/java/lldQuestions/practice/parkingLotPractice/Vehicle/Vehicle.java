@@ -1,10 +1,10 @@
-package lldQuestions.parkingLotPractice.Vehicle;
+package lldQuestions.practice.parkingLotPractice.Vehicle;
 
 import java.util.Objects;
 
-import lldQuestions.parkingLotPractice.Enums.DurationType;
-import lldQuestions.parkingLotPractice.Enums.VehicleType;
-import lldQuestions.parkingLotPractice.FeeStrategy.FeeStrategy;
+import lldQuestions.practice.parkingLotPractice.Enums.DurationType;
+import lldQuestions.practice.parkingLotPractice.Enums.VehicleType;
+import lldQuestions.practice.parkingLotPractice.FeeStrategy.FeeStrategy;
 
 public abstract class Vehicle {
 
