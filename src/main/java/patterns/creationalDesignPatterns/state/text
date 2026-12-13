@@ -1,0 +1,4 @@
+
+i want to create a context object where it will intizlze with red thing then when
+it got triggered it should print that and the context should get updated to other color
+and when we call the state object this should trigger and the context should get updated again
